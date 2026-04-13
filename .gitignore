@@ -1,0 +1,21 @@
+# NotebookLM Automator
+
+# Progress state (resume support)
+.automator_state.json
+
+# Output podcasts (optional — remove if you want to track them)
+podcasts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+slides/
+.mypy_cache/
